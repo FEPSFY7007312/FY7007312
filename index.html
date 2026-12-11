@@ -51,10 +51,13 @@
       <td><a href="#Abstract">Abstract</a></td>
     </tr>
     <tr>
-      <td><a href="#Introduction">Introduction</a></td>
+      <td><a href="#Introduction">Introduction - The cost of carrying a load.</a></td>
     </tr>
     <tr>
-      <td><a href="#Analysis">Analysis</a></td>
+      <td><a href="#Analysis">How do exosuits support the walker taking a step?</a></td>
+    </tr>
+     <tr>
+      <td><a href="#Results">What changes when the suit is removed?</a></td>
     </tr>
     <tr>
       <td><a href="#References">References</a></td>
@@ -111,7 +114,13 @@
   under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
 </p>
 
-
+<!-- Analysis TWO -->
+  <hr>
+  <h3 id="Results">What changes when the suit is removed?</h3>
+  <p id="Results_InText">
+    Lee et al. (2018) tested seven healthy men who had walked with the suit before. Each one carried the same 6.8 kg rucksack at 1.5 m/s on a treadmill. The metabolic rate of each participant was measured with the suit powered off, switched off and removed.
+With the rucksack alone, mean net metabolic rate was 4.35 W/kg. With the powered suit it was 3.70 W/kg. The mean of the seven individual percentage reductions was 14.9%. Figure 2 shows that every participant had a lower rate with the power suit. Individual reduction ranged from 11.3% to 19.6%. For example, participant 1 went from 3.77 to 3.16 W/kg (Lee et al., 2018, Table 1).
+  </p>
 
   
   <!-- References -->
@@ -221,7 +230,9 @@ Available at:
      getWordCount("Introduction_InText") +
      getWordCount("Analysis") +
      getWordCount("Analysis_InText") +
-     getWordCount("Figure1Caption");
+     getWordCount("Figure1Caption") +
+     getWordCount("Results") +
+     getWordCount("Results_InText");
 
       document.getElementById("totalWordCount").textContent = "Main article word count: " + totalWordCount;
     }
