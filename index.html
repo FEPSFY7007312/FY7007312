@@ -174,7 +174,25 @@ Table 1. The main comparisons made in each treadmill study.
   </p>
 
 
+<!-- Results Discussion -->
+  <hr>
+  <h3 id="ResultsDiscussion">How far do the findings apply?</h3>
+  <p id="ResultsDiscussion_InText">
+In Lee et al. (2018), each individual served as their own comparison, and these individuals with prior experience say little about first-time users. Each trial lasted five minutes, and the no-suit trial always came last. Familiarity or fatigue over the session could have influenced these results that made the comparison. 
+Panizzolo et al. (2016) familiarised participants with the suit beforehand and randomised the order of all three conditions. This reduced the risk that the trial order would end up favouring just one condition. So, there were different participants, devices and baselines. This does make it impossible to use this data to find out how much changing payload affects the benefit.
 
+An earlier prototype helps show why this distinction is significant. Asbeck et al. (2015) tested an earlier exosuit. At its best-performing setting, four participants used 6.4% less metabolic energy on average than when they wore the same suit with its cables slack. Using preliminary measurements of the cost of carrying the 10.1 kg device, the researchers estimated that walking with the powered suit required 9.3% more energy overall than walking without it. They did not measure that difference directly.
+</p>
+
+<!-- Conclusion -->
+  <hr>
+  <h3 id="Conclusion">Conclusion?</h3>
+  <p id="Conclusion_InText">
+The powered suit in Lee et al. (2018) more than offset its added burden during short, steady treadmill walking with a 6.8 kg rucksack. Establishing whether the benefit persists on longer walks, uneven terrain or different payloads would require more repeating the powered and no-suit trials under those conditions.
+  </p>
+
+
+  
   
   <!-- References -->
   
@@ -286,7 +304,9 @@ Available at:
      getWordCount("Analysis_InText") +
      getWordCount("Figure1Caption") +
      getWordCount("Results") +
-     getWordCount("Results_InText");
+     getWordCount("Results_InText") +
+     getWordCount("ResultsDiscussion") +
+     getWordCount("ResultsDiscussion_InText");
 
       document.getElementById("totalWordCount").textContent = "Main article word count: " + totalWordCount;
     }
