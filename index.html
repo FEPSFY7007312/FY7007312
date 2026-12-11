@@ -62,7 +62,7 @@
   </table>
 
 
-  
+
   <!-- Last modified time -->
   <div id="last-updated">Click the button to check the last update time.</div>
   <button onclick="getLastUpdatedTime()" style="display: block; margin: 10px auto; padding: 8px 16px;">
@@ -80,18 +80,18 @@
   <!-- Abstract -->
   <hr>
   <h3 id="Abstract">Abstract</h3>
-  <pre id="Abstract_InText" class="ex1">
+  <p id="Abstract_InText">
     Can a powered exosuit save a walker energy after accounting for the weight of the device? Lee et al. (2018) directly compared walking with and without an exosuit, seven participants all carried the same 6.8 kg rucksack at the same speed. Mean net metabolic rate, the power used above standing level per kilogram of body mass, fell from 4.35 to 3.70 W/kg. On average this mean it was 14.9% lower with the powered suit for individuals. A second study, where participants wore the suit throughout the tests, compared a load equivalent to 30% of the walker’s mass to a 6.6 kg lighter load. The first study directly showed a benefit of walking with the suit, and the second gave useful insight without being a direct support. Whether this benefit persists over longer walks or uneven ground remains uncertain. 
-  </pre>
+  </p>
 
   
   <!-- Introduction -->
   <hr>
   <h3 id="Introduction">Introduction - The cost of carrying a load</h3>
-  <pre id="Introduction_InText">
-   At a fixed walking speed, carrying a heavier rucksack increases the rate at which the body uses energy (Bastien et al., 2005). A powered soft exosuit adds mass, but its motors help move the legs. Does the walker use less energy to carry the same rucksack with the suit?
-Net metabolic rate is walking metabolic power minus standing metabolic power, divided by the individual’s body mass Lee et al. (2018). A watt is one joule per second. A lower rate in W/kg means the walker is using energy more slowly above standing level, however this measure alone cannot answer the question, we must compare and analyse data from real tests.
-  </pre>
+  <div id="Introduction_InText">
+   <p>At a fixed walking speed, carrying a heavier rucksack increases the rate at which the body uses energy (Bastien et al., 2005). A powered soft exosuit adds mass, but its motors help move the legs. Does the walker use less energy to carry the same rucksack with the suit?</p>
+  <p>Net metabolic rate is walking metabolic power minus standing metabolic power, divided by the individual’s body mass Lee et al. (2018). A watt is one joule per second. A lower rate in W/kg means the walker is using energy more slowly above standing level, however this measure alone cannot answer the question, we must compare and analyse data from real tests.</p>
+  </div>
 
   
   <!-- Analysis ONE -->
@@ -117,20 +117,56 @@ Net metabolic rate is walking metabolic power minus standing metabolic power, di
   <!-- References -->
   <hr>
   <h3 id="References">References</h3>
-Asbeck, A.T., De Rossi, S.M.M., Holt, K.G. and Walsh, C.J. (2015) ‘A biologically- inspired soft exosuit for walking assistance’, The International Journal of Robotics Research, 34(6), pp. 744–762. Available at: https://doi.org/10.1177/0278364914562476. Full text.
-  
-Bastien, G.J., Willems, P.A., Schepens, B. and Heglund, N.C. (2005) ‘Effect of load and speed on the energetic cost of human walking’, European Journal of Applied Physiology, 94(1–2), pp. 76–83. Available at: https://doi.org/10.1007/s00421-004-1286-z. Author’s full text, chapter 1.
-  
-Huang, T.-W.P. and Kuo, A.D. (2014) ‘Mechanics and energetics of load carriage during human walking’, Journal of Experimental Biology, 217(4), pp. 605–613. Available at: https://doi.org/10.1242/jeb.091587. Full text.
-  
-Lee, S., Kim, J., Baker, L., Long, A., Karavas, N., Menard, N., Galiana, I. and Walsh, C.J. (2018) ‘Autonomous multi-joint soft exosuit with augmentation-power-based control parameter tuning reduces energy cost of loaded walking’, Journal of NeuroEngineering and Rehabilitation, 15, article 66. Available at: https://doi.org/10.1186/s12984-018-0410-y. Full text.
-  
-Panizzolo, F.A., Galiana, I., Asbeck, A.T., Siviy, C., Schmidt, K., Holt, K.G. and Walsh, C.J. (2016) ‘A biologically inspired multi-joint soft exosuit that can reduce the energy cost of loaded walking’, Journal of NeuroEngineering and Rehabilitation, 13, article 43. Available at: https://doi.org/10.1186/s12984-016-0150-9. Full text.
 
+<p id="refAsbeck">
+Asbeck, A.T., De Rossi, S.M.M., Holt, K.G. and Walsh, C.J. (2015) ‘A biologically- inspired soft exosuit for walking assistance’, 
+<i></i>The International Journal of Robotics Research</p>i>, 34(6), pp. 744–762. Available at: 
+ <a href="https://doi.org/10.1177/0278364914562476">https://doi.org/10.1177/0278364914562476</a>a>.
+  <a href="https://biodesign.seas.harvard.edu/sites/g/files/omnuum11441/files/biodesignlab/files/2015_-_asbeck_-_ijrr_-_a_biologically_inspired_soft_exosuit_for_walking_assistance.pdf">Full text</a>.
+</p>
 
+  
+<p id="refBastien">
+  Bastien, G.J., Willems, P.A., Schepens, B. and Heglund, N.C. (2005)
+  ‘Effect of load and speed on the energetic cost of human walking’,
+  <i>European Journal of Applied Physiology</i>, 94(1–2), pp. 76–83.
+  Available at:
+  <a href="https://doi.org/10.1007/s00421-004-1286-z">https://doi.org/10.1007/s00421-004-1286-z</a>.
+  <a href="https://research.dial.uclouvain.be/server/api/core/bitstreams/245b4dfe-ed35-44ba-8412-3794aa0dcc26/content#page=21">Author’s thesis, chapter 1</a>.
+</p>
+
+  
+<p id="refHuang">
+  Huang, T.-W.P. and Kuo, A.D. (2014)
+  ‘Mechanics and energetics of load carriage during human walking’,
+  <i>Journal of Experimental Biology</i>, 217(4), pp. 605–613.
+  Available at:
+  <a href="https://doi.org/10.1242/jeb.091587">https://doi.org/10.1242/jeb.091587</a>.
+  <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3922835/">Full text</a>.
+</p>
+
+<p id="refLee">
+Lee, S., Kim, J., Baker, L., Long, A., Karavas, N., Menard, N., Galiana, I. and Walsh, C.J. (2018) ‘Autonomous multi-joint soft exosuit with augmentation-power-based control parameter tuning reduces energy cost of loaded walking’, 
+<i>Journal of NeuroEngineering and Rehabilitation</i>, 15, article 66.
+Available at: 
+<a href="https://doi.org/10.1186/s12984-018-0410-y">
+  https://doi.org/10.1186/s12984-018-0410-y</a>.
+  </p>
+  
+<p id="refPanizzolo">
+  Panizzolo, F.A., Galiana, I., Asbeck, A.T., Siviy, C., Schmidt, K.,
+  Holt, K.G. and Walsh, C.J. (2016)
+  ‘A biologically-inspired multi-joint soft exosuit that can reduce the energy
+  cost of loaded walking’,
+  <i>Journal of NeuroEngineering and Rehabilitation</i>, 13, article 43.
+  Available at:
+  <a href="https://doi.org/10.1186/s12984-016-0150-9">https://doi.org/10.1186/s12984-016-0150-9</a>.
+</p>
+  
+<!-- Last updated Time -->
   
   <script>
-    // Last modified time from the GitHub API
+   
     async function getLastUpdatedTime() {
       const username = 'FEPSFY7007312';
       const repo = 'FY7007312';
@@ -177,19 +213,19 @@ Panizzolo, F.A., Galiana, I., Asbeck, A.T., Siviy, C., Schmidt, K., Holt, K.G. a
 
       return text.split(/\s+/).length;
     }
+    
+// Count the main stuff required like the article headings n the paragraphs n fig 1 caption
+  function displayTotalWordCount() {
+    const totalWordCount = 
+     getWordCount("Introductiont") +
+     getWordCount("Introduction_InText") +
+     getWordCount("Analysist") +
+     getWordCount("Analysis_InText") +
+     getWordCount("Figure1Captiont");
 
-    // Adds up the word counts from the selected sections and displays the total
-    function displayTotalWordCount() {
-      const abstractCount = getWordCount("Abstract_InText");
-      const introductionCount = getWordCount("Introduction_InText");
-      const analysisCount = getWordCount("Analysis_InText");
-
-      const totalWordCount = abstractCount + introductionCount + analysisCount;
-
-      document.getElementById("totalWordCount").textContent = `Total word count: ${totalWordCount}`;
+      document.getElementById("totalWordCount").textContent = `Main article word count: " + totalWordCount;
     }
 
-   // Display the word count immediately
 displayTotalWordCount();
   </script>
 </body>
