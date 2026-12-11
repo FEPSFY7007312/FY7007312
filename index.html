@@ -93,6 +93,8 @@
     Can a powered exosuit save a walker energy after accounting for the weight of the device? Lee et al. (2018) directly compared walking with and without an exosuit, seven participants all carried the same 6.8 kg rucksack at the same speed. Mean net metabolic rate, the power used above standing level per kilogram of body mass, fell from 4.35 to 3.70 W/kg. On average this mean it was 14.9% lower with the powered suit for individuals. A second study, where participants wore the suit throughout the tests, compared a load equivalent to 30% of the walker’s mass to a 6.6 kg lighter load. The first study directly showed a benefit of walking with the suit, and the second gave useful insight without being a direct support. Whether this benefit persists over longer walks or uneven ground remains uncertain. 
   </p>
 
+
+<div id="MainArticle">
   
   <!-- Introduction -->
   <hr>
@@ -144,9 +146,7 @@ Switching on the suit reduced net metabolic rate by 22.0% compared wearing it un
 Panizzolo et al. (2016) tested seven load carriers at the same treadmill speed. As Table 1 shows, they wore the suit throughout. With a load equivalent to 30% of each walker’s body mass, powering the suit reduced net metabolic power by 14.2% compared with walking with it switched off at the same load. A third condition tested whether the assistance could offset the cost of a heavier pack.
 </p>
 
-<p>
-Table 1. The main comparisons made in each treadmill study.
-</p>
+
 
 <!-- Table 1 -->
   <table id="ResultsTable" style="width: 100%;">
@@ -197,7 +197,7 @@ An earlier prototype helps show why this distinction is significant. Asbeck et a
 The powered suit in Lee et al. (2018) more than offset its added burden during short, steady treadmill walking with a 6.8 kg rucksack. Establishing whether the benefit persists on longer walks, uneven terrain or different payloads would require more repeating the powered and no-suit trials under those conditions.
   </p>
 
-
+</div>
   
   
   <!-- References -->
@@ -302,22 +302,11 @@ Available at:
     }
     
 // Count the main stuff required like the article headings n the paragraphs n fig 1 caption
-  function displayTotalWordCount() {
-    const totalWordCount = 
-     getWordCount("Introduction") +
-     getWordCount("Introduction_InText") +
-     getWordCount("Analysis") +
-     getWordCount("Analysis_InText") +
-     getWordCount("Figure1Caption") +
-     getWordCount("Results") +
-     getWordCount("Results_InText") +
-     getWordCount("ResultsDiscussion") +
-     getWordCount("ResultsDiscussion_InText") +
-     getWordCount("ResultsDiscussion") +
-     getWordCount("ResultsDiscussion_InText");
-
-      document.getElementById("totalWordCount").textContent = "Main article word count: " + totalWordCount;
-    }
+function displayTotalWordCount() {
+  const totalWordCount = getWordCount("MainArticle");
+  document.getElementById("totalWordCount").textContent =
+    "Main article word count: " + totalWordCount;
+}
 
 displayTotalWordCount();
   </script>
